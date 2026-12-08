@@ -1,0 +1,23 @@
+name: tests
+
+on:
+  push:
+    branches: [main, "security/**"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  unittest:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      # tests/test_security_hardening.py solo importa IPtoOS, que usa stdlib +
+      # tkinter (incluido en el Python de windows-latest). No hacen falta deps.
+      - name: Run security regression tests
+        run: python -B -m unittest discover -s tests -v
