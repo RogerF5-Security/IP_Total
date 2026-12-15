@@ -1,6 +1,6 @@
 # Historial de versiones
 
-## [Sin publicar] - 2026-11-30
+## [1.0.1] - 2026-12-15
 
 ### Seguridad
 

@@ -41,7 +41,7 @@ except ImportError:  # pragma: no cover - degradacion controlada
 
 
 APP_NAME = "IP Total"
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.0.1"
 USER_AGENT = f"{APP_NAME}/{APP_VERSION} (Network Audit)"
 DEFAULT_REPORT_DIR = Path(__file__).resolve().parent / "audit_reports"
 
